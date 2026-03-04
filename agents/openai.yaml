@@ -1,0 +1,4 @@
+interface:
+  display_name: "MCP Server Bootstrap"
+  short_description: "引导创建 Python/Node MCP Server 并交付可直接接入的 README"
+  default_prompt: "帮我创建一个 MCP Server：先澄清名称、工具与能力，再按 README 规范生成可运行项目"
